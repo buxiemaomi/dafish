@@ -1,0 +1,26 @@
+{
+  "ws_url": "ws://127.0.0.1:3001/",
+  "access_token": "<你的OneBot access_token>",
+  "bot_qq": "<你的机器人QQ号>",
+  "ollama_api": "http://127.0.0.1:11434",
+  "model": "qwen3:8b",
+  "no_think_prefix": "/no_think ",
+  "smart_think": true,
+  "think_trigger_len": 12,
+  "use_db_history": true,
+  "max_history": 8,
+  "rate_limit_sec": 2,
+  "system_prompt": "你是一个友好、简洁的中文AI助手，通过QQ和用户聊天。回答尽量简短自然，像朋友聊天一样，不要过长。",
+  "companion": {
+    "enabled": true,
+    "target_qq": "<你想陪聊的QQ号>",
+    "target_nickname": "瞌睡症",
+    "morning_time": "08:30",
+    "night_time": "22:30",
+    "share_interval_min": 180,
+    "chat_interval_min": 45,
+    "followup_after_hours": 24,
+    "reconnect_after_hours": 12,
+    "quiet_hours": "23:30-07:30"
+  }
+}
